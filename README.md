@@ -1,1 +1,1 @@
-<img src="./dna.svg?v=2" width="100%" alt="Revanth — current contribution streak, all-time merged pull requests and contributions over the past 12 months" />
+<img src="https://raw.githubusercontent.com/TRevanth29/TRevanth29/main/dna.svg?crop=wide" width="100%" alt="Revanth — current contribution streak, all-time merged pull requests and contributions over the past 12 months" />
