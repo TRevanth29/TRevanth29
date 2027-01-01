@@ -44,7 +44,7 @@ const digits=n=>String(n).length;
 const sw=Math.max(61,29+16*digits(streak));
 const pw=Math.max(94,62+16*digits(prs));
 const cw=40+16*digits(total);
-const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3456" height="1152" viewBox="0 0 2048 682.666667">
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3384" height="756" viewBox="21.333333 119 2005.333334 448" overflow="hidden">
 <title>Revanth — ${streak} day streak, ${prs} merged PRs, ${total} contributions in the last year</title>
 <defs>
   <radialGradient id="jade"><stop stop-color="#89ffdf"/><stop offset=".4" stop-color="#02eb95" stop-opacity=".50"/><stop offset="1" stop-color="#00d892" stop-opacity="0"/></radialGradient>
