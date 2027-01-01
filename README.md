@@ -1,3 +1,1 @@
-## 🔥 GitHub Streak
-
-   [![GitHub Streak](https://streak-stats.demolab.com?user=TRevanth29&theme=github-dark&hide_border=true)](https://streak-stats.demolab.com)
+<img src="./dna.svg" width="100%" alt="Revanth — current contribution streak, all-time merged pull requests and contributions over the past 12 months" />
